@@ -2,7 +2,7 @@
 
 SQL queries for my case study on Olist, a Brazilian e-commerce marketplace, which tests how delivery delays affect customer review scores.
 
-**[View the interactive dashboard on Tableau Public](https://public.tableau.com:9443/views/OlistLateDeliveries_17966064883430/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+**[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/jeramiah.garcia/viz/OlistLateDeliveries_17966064883430/Dashboard1)**
 
 ## Queries
 

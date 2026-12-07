@@ -13,4 +13,4 @@ SQL queries for my case study on Olist, a Brazilian e-commerce marketplace, whic
 
 ## Result
 
-Late orders were 6.7% of orders but 32.4% of 1–2 star reviews, and bad reviews jumped from 12% to 50% within 3 days of a missed date. Late deliveries concentrated in Rio de Janeiro and the Northeast, so I recommended recalibrating delivery estimates there and sending proactive delay alerts
+Late orders were 6.7% of orders but 32.4% of 1–2 star reviews, and bad reviews jumped from 12% to 50% within 3 days of a missed date. Late deliveries concentrated in Rio de Janeiro and the Northeast, so I recommended recalibrating delivery estimates there and sending proactive delay alerts.

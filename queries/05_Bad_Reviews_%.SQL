@@ -1,4 +1,4 @@
--- Step 5: Share of 1-2 star reviews by delivery bin.
+-- Share of 1-2 star reviews by delivery bin.
 -- Result: bad reviews rise from 9.2% (early) to 79.2% (8+ days late).
 WITH delivered_orders AS (
   SELECT
